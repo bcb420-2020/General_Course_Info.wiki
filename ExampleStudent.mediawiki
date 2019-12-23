@@ -1,0 +1,25 @@
+<div class="b1">
+Example Student Page
+</div>
+
+<!-- To position the table of contents at a particular position, include -->
+<!-- the __TOC__ "magic text" -->
+
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+== My info ==
+
+* '''Name''': Example Student
+* '''Github Handle''': example_student
+* '''Link to course Repo''': [[https://github.com/bcb420-2020/General_course_prep|link to Example Student Course Repo]]
+
+== Journal Entries ==
+
+* [[ExampleStudent_SampleJournalEntry|Journal Entry 1]]
+
+== Insights ==
+
