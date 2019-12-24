@@ -17,8 +17,6 @@ In this course we will get to explore gene expression analysis.  Everyone will s
 '''Time and Location''':
 * Tuesday 16:00-18:00 in [http://map.utoronto.ca/utsg/building/005 MSB 4171]
 
----
-
 == Syllabus ==
 
 {| class="wikitable"
@@ -162,3 +160,5 @@ Task:
 === Assignemnt 4 ===
 * '''worth 15 marks'''
 * Due : March 24 , 2020
+
+~~~
