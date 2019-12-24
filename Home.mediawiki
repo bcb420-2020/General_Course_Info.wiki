@@ -141,7 +141,7 @@ The initial assignment worth 5 marks is to set up your repository, personal page
 
 Task:
 
-# submit issue in the [[Student Wiki repo - issues|https://github.com/bcb420-2020/Student_Wiki/issues]] with your github name ( **You will not be able to do the following until you have been added to the bcb420 repository so please do not submit your issue last minute** )
+# submit issue in the [[Student Wiki repo - issues|https://github.com/bcb420-2020/Student_Wiki/issues]] with your github name ( '''You will not be able to do the following until you have been added to the bcb420 repository so please do not submit your issue last minute''' )
 # Set up your Student Wiki Page in the repo that you get added to.
 # Start your course journal on your repo wiki.
 # Add links to your wiki and repo to the main [[Student Wiki page|https://github.com/bcb420-2020/Student_Wiki/wiki]]   
