@@ -29,6 +29,10 @@ In this course we will get to explore gene expression analysis.  Everyone will s
 |-
 ! scope="row"| initial set up
 | 5 marks
+| January 10, 2020
+|-
+! scope="row"| Quiz on preparatory material
+| 20 marks
 | January 20, 2020
 |-
 ! scope="row"| Assignment 1
@@ -46,6 +50,10 @@ In this course we will get to explore gene expression analysis.  Everyone will s
 ! scope="row"| Assignment 4
 | 15 marks
 | March 24, 2020
+|-
+! scope="row"| Journal/Insights
+| 15 marks
+| On going.
 |-
 ! scope="row" | Total
 | colspan="2"| 100 marks
