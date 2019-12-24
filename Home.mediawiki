@@ -128,9 +128,6 @@ Additionally, the course requires:
 ! scope="row"| March 31, 2020
 | 
 | 
-|-
-! scope="row" | Total
-| colspan="2"| 100 marks
 |}
 
 == Assignments ==
