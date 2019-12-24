@@ -1,6 +1,6 @@
 = BCB420 - Computational System Biology =
 
-[BCB420H1](http://coursefinder.utoronto.ca/course-search/search/courseInquiry?methodToCall=start&viewId=CourseDetails-InquiryView&courseId=BCB420H1S20201#.XgFHJJM3kWo) - Spring 2020
+[http://coursefinder.utoronto.ca/course-search/search/courseInquiry?methodToCall=start&viewId=CourseDetails-InquiryView&courseId=BCB420H1S20201#.XgFHJJM3kWo BCB420H1] - Spring 2020
 
 In this course we will get to explore gene expression analysis.  Everyone will select their own dataset from [[GEO|https://www.ncbi.nlm.nih.gov/geo/]].  Once you have selected your dataset you will:
 * process and clean the dataset and examine global properties of the data. (Assignment #1)
