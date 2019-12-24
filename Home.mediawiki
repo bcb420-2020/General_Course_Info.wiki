@@ -15,7 +15,7 @@ In this course we will get to explore gene expression analysis.  Everyone will s
 * Owen Whitley
 
 '''Time and Location''':
-* Tuesday 16:00-18:00 in [MSB 4171](http://map.utoronto.ca/utsg/building/005)
+* Tuesday 16:00-18:00 in [http://map.utoronto.ca/utsg/building/005 MSB 4171]
 
 ---
 
