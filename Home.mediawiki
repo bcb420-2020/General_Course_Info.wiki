@@ -71,7 +71,7 @@ Additionally, the course requires:
 In order to bring everyone to the same level there are a set of preparatory lessons that everyone should go through.  The quiz on the third week of the course will be based on the contents of this material.  The material are divided into 3 sections and each section has a set of tasks that you can work through. ('''As you work through the exercises don't forget to update your journal with your progress'''):
 # [https://bcb420-2020.github.io/General_course_prep/ Basic course prep]
 # [https://bcb420-2020.github.io/R_basics/ R basics]
-# Bioinformatics basics
+# [https://bcb420-2020.github.io/Bioinfo_Basics/ Bioinformatics basics]
 
 == Lectures ==
 
