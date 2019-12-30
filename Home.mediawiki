@@ -70,8 +70,39 @@ Additionally, the course requires:
 
 In order to bring everyone to the same level there are a set of preparatory lessons that everyone should go through.  The quiz on the third week of the course will be based on the contents of this material.  The material are divided into 3 sections and each section has a set of tasks that you can work through. ('''As you work through the exercises don't forget to update your journal with your progress'''):
 # [https://bcb420-2020.github.io/General_course_prep/ Basic course prep]
+#* [https://bcb420-2020.github.io/General_course_prep/wiki.html Wiki Editing]
+#* [https://bcb420-2020.github.io/General_course_prep/journal.html Journal]
+#* [https://bcb420-2020.github.io/General_course_prep/insights.html Insights]
+#* [https://bcb420-2020.github.io/General_course_prep/plagiarism.html Plagiarism] - '''Mandatory'''
+#* [https://bcb420-2020.github.io/General_course_prep/backup.html Data backups]
+#* [https://bcb420-2020.github.io/General_course_prep/netiquette-network-etiquette.html Netiquette]
+#* [https://bcb420-2020.github.io/General_course_prep/information-sources-for-bioinformatics.html Bioinformatics information sources] 
 # [https://bcb420-2020.github.io/R_basics/ R basics]
+#* [https://bcb420-2020.github.io/R_basics/r-install.html Installing R]
+#* [https://bcb420-2020.github.io/R_basics/r-setup.html Setting up R]
+#* [https://bcb420-2020.github.io/R_basics/r-console.html R console and scripts]
+#* [https://bcb420-2020.github.io/R_basics/r-help.html R help]
+#* [https://bcb420-2020.github.io/R_basics/r-snytax.html Basic R Syntax]
+#* [https://bcb420-2020.github.io/R_basics/r-scalars.html R Scalars and Vectors]
+#* [https://bcb420-2020.github.io/R_basics/r-data-frames.html R data frames]
+#* [https://bcb420-2020.github.io/R_basics/r-lists.html R lists]
+#* [https://bcb420-2020.github.io/R_basics/r-subsetting.html Subsetting and Filtering R Objects]
+#* [https://bcb420-2020.github.io/R_basics/r-control-structures.html Control Structures in R]
+#* [https://bcb420-2020.github.io/R_basics/r-functions.html R Functions]
+#* [https://bcb420-2020.github.io/R_basics/r-plots.html R Plots]
+#* [https://bcb420-2020.github.io/R_basics/r-code-style.html Coding Style]
+#* [https://bcb420-2020.github.io/R_basics/r-intro.html Intro to R]  
 # [https://bcb420-2020.github.io/Bioinfo_Basics/ Bioinformatics basics]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/abstractions.html Abstractions for Bioinformatics]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/storing-data.html Storing Data]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/bioinfo-databases.html Bioinformatics Databases]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/ncbi-services.html NCBI Data services]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/data-integration.html Data Integration]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/expression-analysis.html Expression Analysis]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/geo.html Gene Expression Omnibus]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html Differential Gene Expression]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/multiple-testing.html Multiple Testing and Significance]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html#geo2r GEO2R]
 
 == Lectures ==
 
@@ -83,11 +114,11 @@ In order to bring everyone to the same level there are a set of preparatory less
 |-
 ! scope="row"| January 7, 2020
 | Introduction to BCB420, expectations, marking
-| 
+| We will review the contents of :<br> [https://bcb420-2020.github.io/General_course_prep/ Basic course prep]
 |-
 ! scope="row"| January 14, 2020
 | Review of preparatory material<br> and Mock Quiz 
-| 
+| We will review the contents of :<br> [https://bcb420-2020.github.io/Bioinfo_Basics/ Bioinformatics basics].<br> Make sure to read: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3531084/ GEO2R] and [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4944384/ GEO]
 |-
 ! scope="row"| January 21, 2020
 | Quiz on preparatory material 
@@ -134,6 +165,15 @@ In order to bring everyone to the same level there are a set of preparatory less
 | 
 |}
 
+== Quiz ==
+
+* ''' worth 20 marks'''
+* '''The Quiz will be held on January 21, 2020'''
+
+The quiz will take place in the third week of classes and will test your knowledge on Basic course info and R basics in the preparatory material listed above.  In order to prepare for it go through all the exercises outlined above.  '''We will also have a mock quiz in the second week of class so you can know what to expect on the quiz'''.  <br>
+
+This course does not teach how to program or use R.  It is expected that you already have experience using R.  The preparatory material should help refresh your skills.   
+
 == Assignments ==
 
 === Initial set up ===
@@ -154,6 +194,8 @@ Task:
 === Assignemnt 1 ===
 * '''worth 15 marks'''
 * Due : January 28 , 2020
+
+Data set selection and initial Processing. 
 
 === Assignemnt 2 ===
 * '''worth 15 marks'''
