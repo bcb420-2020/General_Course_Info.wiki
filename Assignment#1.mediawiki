@@ -1,0 +1,93 @@
+= Assignment #1 =
+
+__TOC__
+
+== Overview ==
+* Remember to document your work in your journal concurrently with your progress. Journal entries that are uploaded in bulk at the end of your work will not be considered evidence of ongoing engagement.
+* Your task will involve writing an R Notebook. Place your notebook code in your bcb-420 github repo in the bcb420-2020 organization and link to the Notebook from your Journal.
+* Your work must be complete by 20:00 on the due date.
+
+Your task is to select an expression dataset that is of interest to you. This dataset will be used for all subsequent assignment in the course. Currently, GEO contains expression data collected from a variety of technologies.  Make sure you choose gene expression platform like microarrays or RNAseq experiments but '''I highly recommend finding an RNASeq dataset'''. 
+
+We want expression datasets -
+* with good coverage;
+* not much older than ten years (quality!);
+* with sufficient numbers of replicates;
+* collected under interesting conditions;
+* mapped to unique human gene identifiers.
+
+For this assignment you will prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
+
+To avoid mistakes in preparing the dataset, discuss your approach with your class members, or post questions on the mailing list. You are encouraged to discuss strategies with anyone however the notebook you submit must be entirely your own and you must not copy code from elsewhere.
+
+== Select an Expression Data Set ==
+
+'''1''' – Choose a dataset of native, healthy human cells or tissue ...<br>
+
+An exception can be made if you feel that you have discovered an experiment on different cells that will be particularly useful regardless. If so, contact me for special permission.
+
+'''2''' – Choose an interesting experiment ...<br>
+
+Their expression response to the experimental conditions must reflect some biological property. Ideally, this will be a physiological response of some sort. It is your task to reflect on this question and choose accordingly.
+
+'''3''' – Make sure the coverage is as complete as possible ...<br>
+
+Experiments that measure expression for only a small subset of genes are not suitable.
+
+'''4''' – Choose high-quality experiments ...<br>
+
+The experiments should be performed with technical replicates (the more the better), and you will average the replicates as you prepare the feature data set. It also should be performed with mature experimental platforms, according to best-practice procedures; therefore we should choose recent experiments (not older than ten years). As above, contact me for special permission if you want to deviate from this requirement.
+
+'''Claim the dataset on the dataset signup page of the [https://github.com/bcb420-2020/Student_Wiki/wiki Student Wiki].'''
+
+== Clean the data and map to HUGO symbols ==
+
+Develop your code in an R Notebook that you submit as part of this task. The script should implement the following workflow:
+
+'''1'''– Download the data ...<br>
+Do not work on manually downloaded data, but use the GEOquery Bioconductor package. (Obviously, do not re-download the dataset every time you run the script, but figure out a strategy to download only when necessary.) Sample code is in the R code associated with the RPR-GEO2R learning unit.
+
+'''2''' – Assess ...<br>
+Compute overview statistics to assess data quality for the control and test conditions in your dataset. 
+
+'''3''' – Map ...<br>
+Your dataset probably does not contain HUGO gene symbols as row identifiers - you need to map rows to symbols. How? You will need to figure out how to handle unmapped rows (these are likely outdated aliases of current symbols, or possibly deprecated ORFs). You also need to figure out what to do with rows that map to more than one symbol (perhaps the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene.) Finally you need to figure out what to do with multiple rows that map to the same symbol (these could be splice variants, or probes that are designed as internal controls). 
+
+'''4''' – Clean ...<br>
+There are two considerations you need to go through: removing outliers, and imputing missing data. Whether one should remove outliers is a matter of debate^[See [this](https://stats.stackexchange.com/questions/200534/is-it-ok-to-remove-outliers-from-data/200923) conversation on cross-validated for example.], but if one has well founded reasons to believe a measurement error has occurred, the measurement should indeed be discarded.  
+
+== Apply Normalization ==
+
+Next, normalize the data. Depending on your dataset you might choose different methods to normalize your data.  Which normalization method did you use and why?  Include plots to demonstrate your pre- and post normalization data. 
+
+The final result of your notebook needs to be a dataframe with x numeric columns (depending on how many samples you have). All rows should have a unique HUGO symbols, and the HUGO symbols must be defined as rownames of the dataframe.
+
+I expect that you have actually produced such a dataset and have it available on your computer for reference. Do not upload this data to Github.
+If your script does not produce a data set according to these exact specifications, this must be clearly stated in the script.
+
+== Interpret, and document ==
+
+The steps above conclude the actual data preparation. The report should also address the following questions:
+
+* What are the control and test conditions of the dataset?
+* Why is the dataset of interest to you?
+* Were there expression values that were not unique for specific genes? How did you handle these?
+* Were there expression values that could not be mapped to current HUGO symbols?
+* How many outliers were removed?
+* How did you handle replicates?
+* What is the final coverage of your dataset?
+
+Make sure your script contains the complete workflow, is fully commented, and contains all essential elements suggested by the script template^[Refer to the script template inst/extdata/scripts/scriptTemplate.R in the _zu_ project repository.]. This is a collaborative project - form matters.
+
+
+== Further reading, links and resources ==
+
+* Quantile Normalization is provided in the [https://bioconductor.org/packages/release/bioc/html/preprocessCore.html preprocessCore Bioconductor package]:
+** Bolstad et al. (2003) A comparison of normalization methods for high density oligonucleotide array data based on variance and bias. Bioinformatics 19:185-93. (pmid: 12538238)[https://www.ncbi.nlm.nih.gov/pubmed/12538238 PubMed],[https://academic.oup.com/bioinformatics/article/19/2/185/372664 DOI]
+** [https://master.bioconductor.org/packages/release/workflows/html/RNAseq123.html RNA-seq analysis is easy as 1-2-3 with limma, Glimma and edgeR] Bioconductor workflow for RNAseq differential expression analysis with **edgeR**.
+** [https://master.bioconductor.org/packages/release/workflows/html/rnaseqGene.html RNA-seq workflow: gene-level exploratory analysis and differential expression] Bioconductor workflow for RNAseq differential expression analysis with DEseq2.
+** [https://www.genenames.org/ HUGO Gene Nomenclature Committee] - the authoritative information source for gene symbols. Includes search functions for synonyms. aliases and other information, as well as downloadable data.
+* Good discussion of current microarray normalization strategies, as well as a proposal how to apply QN to case/control datasets:
+** Cheng et al. (2016) CrossNorm: a novel normalization strategy for microarray data in cancers. Sci Rep 6:18898. (pmid: 26732145)[https://www.ncbi.nlm.nih.gov/pubmed/26732145 PubMed],[https://www.nature.com/articles/srep18898 DOI]
+* Quackenbusch's paper is now old, but an often-cited standard reference in the field:
+** Quackenbush (2002) Microarray data normalization and transformation. Nat Genet 32 Suppl:496-501. (pmid: 12454644) [https://www.ncbi.nlm.nih.gov/pubmed/12454644 PubMed],[https://www.nature.com/articles/ng1032z DOI]
