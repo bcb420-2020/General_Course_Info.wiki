@@ -54,7 +54,7 @@ Compute overview statistics to assess data quality for the control and test cond
 Your dataset probably does not contain HUGO gene symbols as row identifiers - you need to map rows to symbols. How? You will need to figure out how to handle unmapped rows (these are likely outdated aliases of current symbols, or possibly deprecated ORFs). You also need to figure out what to do with rows that map to more than one symbol (perhaps the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene.) Finally you need to figure out what to do with multiple rows that map to the same symbol (these could be splice variants, or probes that are designed as internal controls). 
 
 '''4''' – Clean ...<br>
-There are two considerations you need to go through: removing outliers, and imputing missing data. Whether one should remove outliers is a matter of debate^[See [this](https://stats.stackexchange.com/questions/200534/is-it-ok-to-remove-outliers-from-data/200923) conversation on cross-validated for example.], but if one has well founded reasons to believe a measurement error has occurred, the measurement should indeed be discarded.  
+There are two considerations you need to go through: removing outliers, and imputing missing data. Whether one should remove outliers is a matter of debate ([https://stats.stackexchange.com/questions/200534/is-it-ok-to-remove-outliers-from-data/200923 See here] conversation on cross-validated for example.), but if one has well founded reasons to believe a measurement error has occurred, the measurement should indeed be discarded.  
 
 == Apply Normalization ==
 
