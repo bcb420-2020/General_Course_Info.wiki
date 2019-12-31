@@ -7,7 +7,7 @@ __TOC__
 * Your task will involve writing an R Notebook. Place your notebook code in your bcb-420 github repo in the bcb420-2020 organization and link to the Notebook from your Journal.
 * Your work must be complete by 20:00 on the due date.
 
-Your task is to select an expression dataset that is of interest to you. This dataset will be used for all subsequent assignment in the course. Currently, GEO contains expression data collected from a variety of technologies.  Make sure you choose gene expression platform like microarrays or RNAseq experiments but '''I highly recommend finding an RNASeq dataset'''. 
+Your task is to select an expression dataset that is of interest to you. This dataset will be used for all subsequent assignment in the course. Currently, GEO contains expression data collected from a variety of technologies.  Make sure you choose gene expression platform like microarrays or RNAseq experiments but '''Be aware that there is a slightly different method when using an RNASeq dataset'''. 
 
 We want expression datasets -
 * with good coverage;
