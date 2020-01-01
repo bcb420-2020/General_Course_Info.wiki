@@ -1,4 +1,4 @@
-__NOTOC__
+__TOC__
 = BCB420 - Computational System Biology =
 
 [http://coursefinder.utoronto.ca/course-search/search/courseInquiry?methodToCall=start&viewId=CourseDetails-InquiryView&courseId=BCB420H1S20201#.XgFHJJM3kWo BCB420H1] - Spring 2020
