@@ -76,6 +76,7 @@ In order to bring everyone to the same level there are a set of preparatory less
 #* [https://bcb420-2020.github.io/General_course_prep/plagiarism.html Plagiarism] - '''Mandatory'''
 #* [https://bcb420-2020.github.io/General_course_prep/backup.html Data backups]
 #* [https://bcb420-2020.github.io/General_course_prep/netiquette-network-etiquette.html Netiquette]
+#* [https://bcb420-2020.github.io/General_course_prep/technial-questions.html Technical Questions]
 #* [https://bcb420-2020.github.io/General_course_prep/information-sources-for-bioinformatics.html Bioinformatics information sources] 
 # [https://bcb420-2020.github.io/R_basics/ R basics]
 #* [https://bcb420-2020.github.io/R_basics/r-install.html Installing R]
