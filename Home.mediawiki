@@ -98,12 +98,12 @@ In order to bring everyone to the same level there are a set of preparatory less
 #* [https://bcb420-2020.github.io/Bioinfo_Basics/storing-data.html Storing Data]
 #* [https://bcb420-2020.github.io/Bioinfo_Basics/bioinfo-databases.html Bioinformatics Databases]
 #* [https://bcb420-2020.github.io/Bioinfo_Basics/ncbi-services.html NCBI Data services]
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/data-integration.html Data Integration] - '''Not included in in quiz material'''
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/expression-analysis.html Expression Analysis] - '''Not included in in quiz material'''
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/geo.html Gene Expression Omnibus] - '''Not included in in quiz material'''
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html Differential Gene Expression] - '''Not included in in quiz material'''
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/multiple-testing.html Multiple Testing and Significance] - '''Not included in in quiz material'''
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html#geo2r GEO2R] - '''Not included in in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/data-integration.html Data Integration] - '''Not included in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/expression-analysis.html Expression Analysis] - '''Not included in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/geo.html Gene Expression Omnibus] - '''Not included in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html Differential Gene Expression] - '''Not included in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/multiple-testing.html Multiple Testing and Significance] - '''Not included in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html#geo2r GEO2R] - '''Not included in quiz material'''
 
 == Lectures ==
 
