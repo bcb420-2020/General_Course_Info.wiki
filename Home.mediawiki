@@ -98,12 +98,12 @@ In order to bring everyone to the same level there are a set of preparatory less
 #* [https://bcb420-2020.github.io/Bioinfo_Basics/storing-data.html Storing Data]
 #* [https://bcb420-2020.github.io/Bioinfo_Basics/bioinfo-databases.html Bioinformatics Databases]
 #* [https://bcb420-2020.github.io/Bioinfo_Basics/ncbi-services.html NCBI Data services]
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/data-integration.html Data Integration]
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/expression-analysis.html Expression Analysis]
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/geo.html Gene Expression Omnibus]
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html Differential Gene Expression]
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/multiple-testing.html Multiple Testing and Significance]
-#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html#geo2r GEO2R]
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/data-integration.html Data Integration] - '''Not included in in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/expression-analysis.html Expression Analysis] - '''Not included in in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/geo.html Gene Expression Omnibus] - '''Not included in in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html Differential Gene Expression] - '''Not included in in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/multiple-testing.html Multiple Testing and Significance] - '''Not included in in quiz material'''
+#* [https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html#geo2r GEO2R] - '''Not included in in quiz material'''
 
 == Lectures ==
 
@@ -191,6 +191,9 @@ Task:
 # Set up your Student Wiki Page in the repo that you get added to.
 # Start your course journal on your repo wiki.
 # Add links to your wiki and repo to the main [[Student Wiki page|https://github.com/bcb420-2020/Student_Wiki/wiki]]   
+# download and install [[docker|https://www.docker.com/products/docker-desktop]]
+# create a new image and container from the bcb420 Dockerfile
+# Document your progress as a new entry in your journal
 
 === Assignemnt 1 ===
 * '''worth 15 marks'''
