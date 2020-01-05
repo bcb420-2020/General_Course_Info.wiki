@@ -107,6 +107,8 @@ In order to bring everyone to the same level there are a set of preparatory less
 
 == Lectures ==
 
+The below schedule outline is not set in stone.  It '''will''' be changed and updated as we progress through the material. 
+
 {| class="wikitable"
 |-
 ! scope="col"| Date
