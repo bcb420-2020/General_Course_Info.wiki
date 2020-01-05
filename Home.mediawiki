@@ -122,19 +122,19 @@ In order to bring everyone to the same level there are a set of preparatory less
 | We will review the contents of :<br> [https://bcb420-2020.github.io/Bioinfo_Basics/ Bioinformatics basics].<br> Make sure to read: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3531084/ GEO2R] and [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4944384/ GEO]
 |-
 ! scope="row"| January 21, 2020
-| Quiz on preparatory material 
+| Quiz on preparatory material <br> Getting RNASeq data from GEO? or other sources?
 | 
 |-
 ! scope="row"| January 28, 2020
-| 
+| Differential gene expression analysis
 | Assignment #1 Due
 |-
 ! scope="row"| February 4, 2020
-| 
+| Differential gene expression analysis cont'd
 | 
 |-
 ! scope="row"| February 11, 2020
-| 
+| Enrichment Analysis and Annotation Sources
 | Assignment #2 Due
 |-
 ! scope="row"| February 18, 2020
@@ -142,16 +142,16 @@ In order to bring everyone to the same level there are a set of preparatory less
 | 
 |-
 ! scope="row"| February 25, 2020
-| 
+| GSEA and friends.
 | 
 |-
 ! scope="row"| March 3, 2020
+| GSEA and friends - cont'd
 | 
-| Assignment #3 Due
 |-
 ! scope="row"| March 10, 2020
 | 
-| 
+| Assignment #3 Due
 |-
 ! scope="row"| March 17, 2020
 | 
@@ -207,10 +207,8 @@ Data set selection and initial Processing.
 
 === Assignemnt 3 ===
 * '''worth 15 marks'''
-* Due : March 3 , 2020
+* Due : March 10 , 2020
 
 === Assignemnt 4 ===
 * '''worth 15 marks'''
 * Due : March 24 , 2020
-
-~~~~~
