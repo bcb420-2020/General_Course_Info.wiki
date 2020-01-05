@@ -143,18 +143,18 @@ In order to bring everyone to the same level there are a set of preparatory less
 |-
 ! scope="row"| February 25, 2020
 | GSEA and friends.
-| 
+| Read [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1239896/ GSEA] and [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3618321/ GSVA]
 |-
 ! scope="row"| March 3, 2020
 | GSEA and friends - cont'd
 | 
 |-
 ! scope="row"| March 10, 2020
-| 
+| Cytoscape
 | Assignment #3 Due
 |-
 ! scope="row"| March 17, 2020
-| 
+| Cytoscape Apps and RCy3
 | 
 |-
 ! scope="row"| March 24, 2020
