@@ -6,8 +6,7 @@ __TOC__
 In this course we will get to explore gene expression analysis.  Everyone will select their own dataset from [[GEO|https://www.ncbi.nlm.nih.gov/geo/]].  Once you have selected your dataset you will:
 * process and clean the dataset and examine global properties of the data. (Assignment #1)
 * conduct differential gene expression analysis to uncover the strongest signals in the data. (Assignment #2)
-* perform pathway and network analysis to uncover novel aspects about your dataset. (Assignment #3)
-* incorporate and integrate additional data sources to complement your dataset analysis. (Assignment #4)
+* perform pathway and network analysis to uncover novel aspects about your dataset. Incorporate and integrate additional data sources to complement your dataset analysis. (Assignment #3)
 
 '''Instructors''':
 * Ruth Isserlin 
@@ -35,19 +34,15 @@ In this course we will get to explore gene expression analysis.  Everyone will s
 | January 21, 2020
 |-
 ! scope="row"| Assignment 1
-| 15 marks
-| January 27, 2020
+| 20 marks
+| February 4, 2020
 |-
 ! scope="row"| Assignment 2
-| 15 marks
+| 20 marks
 | February 11, 2020
 |-
 ! scope="row"| Assignment 3
-| 15 marks
-| March 3, 2020
-|-
-! scope="row"| Assignment 4
-| 15 marks
+| 20 marks
 | March 24, 2020
 |-
 ! scope="row"| Journal/Insights
@@ -129,15 +124,15 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 |-
 ! scope="row"| January 28, 2020
 | Differential gene expression analysis
-| Assignment #1 Due
+| 
 |-
 ! scope="row"| February 4, 2020
 | Differential gene expression analysis cont'd
-| 
+| Assignment #1 Due
 |-
 ! scope="row"| February 11, 2020
 | Enrichment Analysis and Annotation Sources
-| Assignment #2 Due
+| 
 |-
 ! scope="row"| February 18, 2020
 | Reading Week - no class
@@ -149,11 +144,11 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 |-
 ! scope="row"| March 3, 2020
 | GSEA and friends - cont'd
-| 
+| Assignment #2 Due
 |-
 ! scope="row"| March 10, 2020
 | Cytoscape
-| Assignment #3 Due
+| 
 |-
 ! scope="row"| March 17, 2020
 | Cytoscape Apps and RCy3
@@ -161,7 +156,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 |-
 ! scope="row"| March 24, 2020
 | 
-| Assignment #4 Due
+| Assignment #3 Due
 |-
 ! scope="row"| March 31, 2020
 | 
@@ -198,19 +193,16 @@ Task:
 # Document your progress as a new entry in your journal
 
 === Assignemnt 1 ===
-* '''worth 15 marks'''
-* Due : January 28 , 2020
+* '''worth 20 marks'''
+* Due : February 4 , 2020
 
 Data set selection and initial Processing. 
 
 === Assignemnt 2 ===
-* '''worth 15 marks'''
-* Due : February 11 , 2020
+* '''worth 20 marks'''
+* Due : March 3 , 2020
 
 === Assignemnt 3 ===
-* '''worth 15 marks'''
-* Due : March 10 , 2020
-
-=== Assignemnt 4 ===
-* '''worth 15 marks'''
+* '''worth 20 marks'''
 * Due : March 24 , 2020
+
