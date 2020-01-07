@@ -39,7 +39,7 @@ In this course we will get to explore gene expression analysis.  Everyone will s
 |-
 ! scope="row"| Assignment 2
 | 20 marks
-| February 11, 2020
+| March 3, 2020
 |-
 ! scope="row"| Assignment 3
 | 20 marks
