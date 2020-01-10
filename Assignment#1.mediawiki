@@ -42,10 +42,10 @@ The experiments should be performed with technical replicates (the more the bett
 
 == Clean the data and map to HUGO symbols ==
 
-Develop your code in an R Notebook that you submit as part of this task. The script should implement the following workflow:
+Develop your code in an R Notebook that you submit as part of this task. The notebook should implement the following workflow:
 
 '''1'''– Download the data ...<br>
-Do not work on manually downloaded data, but use the GEOquery Bioconductor package. (Obviously, do not re-download the dataset every time you run the script, but figure out a strategy to download only when necessary.) Sample code is in the R code associated with the RPR-GEO2R learning unit.
+Do not work on manually downloaded data, but use the GEOquery Bioconductor package. (Obviously, do not re-download the dataset every time you run the notebook, but figure out a strategy to download only when necessary.) Sample code is in the R code associated with the RPR-GEO2R learning unit.
 
 '''2''' – Assess ...<br>
 Compute overview statistics to assess data quality for the control and test conditions in your dataset. 
@@ -54,7 +54,7 @@ Compute overview statistics to assess data quality for the control and test cond
 Your dataset probably does not contain HUGO gene symbols as row identifiers - you need to map rows to symbols. How? You will need to figure out how to handle unmapped rows (these are likely outdated aliases of current symbols, or possibly deprecated ORFs). You also need to figure out what to do with rows that map to more than one symbol (perhaps the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene.) Finally you need to figure out what to do with multiple rows that map to the same symbol (these could be splice variants, or probes that are designed as internal controls). 
 
 '''4''' – Clean ...<br>
-There are two considerations you need to go through: removing outliers, and imputing missing data. Whether one should remove outliers is a matter of debate ([https://stats.stackexchange.com/questions/200534/is-it-ok-to-remove-outliers-from-data/200923 See here] conversation on cross-validated for example.), but if one has well founded reasons to believe a measurement error has occurred, the measurement should indeed be discarded.  
+Removing outliers -  Whether one should remove outliers is a matter of debate ([https://stats.stackexchange.com/questions/200534/is-it-ok-to-remove-outliers-from-data/200923 See here] conversation on cross-validated for example.), but if one has well founded reasons to believe a measurement error has occurred, the measurement should indeed be discarded.  
 
 == Apply Normalization ==
 
@@ -63,7 +63,7 @@ Next, normalize the data. Depending on your dataset you might choose different m
 The final result of your notebook needs to be a dataframe with x numeric columns (depending on how many samples you have). All rows should have a unique HUGO symbols, and the HUGO symbols must be defined as rownames of the dataframe.
 
 I expect that you have actually produced such a dataset and have it available on your computer for reference. Do not upload this data to Github.
-If your script does not produce a data set according to these exact specifications, this must be clearly stated in the script.
+If your notebook does not produce a data set according to these exact specifications, this must be clearly stated in the notebook.
 
 == Interpret, and document ==
 
@@ -77,15 +77,15 @@ The steps above conclude the actual data preparation. The report should also add
 * How did you handle replicates?
 * What is the final coverage of your dataset?
 
-Make sure your script contains the complete workflow, is fully commented, and contains all essential elements suggested by the script template^[Refer to the script template inst/extdata/scripts/scriptTemplate.R in the _zu_ project repository.]. This is a collaborative project - form matters.
+Make sure your notebook contains the complete workflow, is fully commented, and contains all essential elements.
 
 == What to hand in ==
-All of your work should be written out as an RNotebook.  Explanations of each step should be outlined using rmarkdown in the notebook interspersed with the code needed to perform the described task.  **Make sure all the questions listed in the interpretation section are addressed.**
+All of your work should be written out as an RNotebook.  Explanations of each step should be outlined using rmarkdown in the notebook interspersed with the code needed to perform the described task.  '''Make sure all the questions listed in the interpretation section are addressed.'''
 
 * knit your RNotebook to html and pdf.  
-  * submit your pdf 
-  * create link to your html notebook on the readme of your repository.
-  * Add the link to the student wiki.  
+** submit your pdf 
+** create link to your html notebook on the readme of your repository.
+** Add the link to the student wiki.  
 
 == Further reading, links and resources ==
 
