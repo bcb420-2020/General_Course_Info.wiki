@@ -53,6 +53,7 @@ In this course we will get to explore gene expression analysis.  Everyone will s
 | colspan="2"| 100 marks
 |}
 
+'''late penalties will be applied according to the following formula: (marks achieved) * 0.5^(fractional days late). However material submitted more than 3.0 days late (72 hours or more) will be marked zero.'''
 
 == Preparatory Materials and Prerequisites ==
 
