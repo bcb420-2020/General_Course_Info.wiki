@@ -79,6 +79,13 @@ The steps above conclude the actual data preparation. The report should also add
 
 Make sure your script contains the complete workflow, is fully commented, and contains all essential elements suggested by the script template^[Refer to the script template inst/extdata/scripts/scriptTemplate.R in the _zu_ project repository.]. This is a collaborative project - form matters.
 
+== What to hand in ==
+All of your work should be written out as an RNotebook.  Explanations of each step should be outlined using rmarkdown in the notebook interspersed with the code needed to perform the described task.  **Make sure all the questions listed in the interpretation section are addressed.**
+
+* knit your RNotebook to html and pdf.  
+  * submit your pdf 
+  * create link to your html notebook on the readme of your repository.
+  * Add the link to the student wiki.  
 
 == Further reading, links and resources ==
 
