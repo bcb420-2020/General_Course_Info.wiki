@@ -110,58 +110,72 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="col"| Date
 ! scope="col"| Topic
 ! scope="col"| Notes
+! scope="col"| Lecture
 |-
 ! scope="row"| January 7, 2020
 | Introduction to BCB420, expectations, marking
 | We will review the contents of :<br> [https://bcb420-2020.github.io/General_course_prep/ Basic course prep]
+| [https://risserlin.github.io/BCB420-lectures-public/lecture1.html#1 lecture 1 slides]
 |-
 ! scope="row"| January 14, 2020
 | Review of preparatory material<br> and Mock Quiz 
 | We will review the contents of :<br> [https://bcb420-2020.github.io/Bioinfo_Basics/ Bioinformatics basics].<br> Make sure to read: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3531084/ GEO2R] and [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4944384/ GEO]
+| 
 |-
 ! scope="row"| January 21, 2020
 | Quiz on preparatory material <br> Getting RNASeq data from GEO? or other sources?
+| 
 | 
 |-
 ! scope="row"| January 28, 2020
 | Differential gene expression analysis
 | 
+| 
 |-
 ! scope="row"| February 4, 2020
 | Differential gene expression analysis cont'd
 | Assignment #1 Due
+| 
 |-
 ! scope="row"| February 11, 2020
 | Enrichment Analysis and Annotation Sources
+| 
 | 
 |-
 ! scope="row"| February 18, 2020
 | Reading Week - no class
 | 
+| 
 |-
 ! scope="row"| February 25, 2020
 | GSEA and friends.
 | Read [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1239896/ GSEA] and [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3618321/ GSVA]
+| 
 |-
 ! scope="row"| March 3, 2020
 | GSEA and friends - cont'd
 | Assignment #2 Due
+| 
 |-
 ! scope="row"| March 10, 2020
 | Cytoscape
+| 
 | 
 |-
 ! scope="row"| March 17, 2020
 | Cytoscape Apps and RCy3
 | 
+| 
 |-
 ! scope="row"| March 24, 2020
 | 
 | Assignment #3 Due
+| 
 |-
 ! scope="row"| March 31, 2020
 | 
-| 
+|
+|  
 |}
 
 == Quiz ==
