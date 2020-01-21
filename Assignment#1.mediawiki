@@ -87,6 +87,8 @@ All of your work should be written out as an RNotebook.  Explanations of each st
 ** create link to your html notebook on the readme of your repository.
 ** Add the link to the student wiki.  
 
+'''We will be pulling your repos and compiling your notebooks as well.  Make sure that all additional packages not in the base docker image are checked for and installed if needed.'''
+
 == Further reading, links and resources ==
 
 * Quantile Normalization is provided in the [https://bioconductor.org/packages/release/bioc/html/preprocessCore.html preprocessCore Bioconductor package]:
