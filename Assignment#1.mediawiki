@@ -36,7 +36,7 @@ Experiments that measure expression for only a small subset of genes are not sui
 
 '''4''' – Choose high-quality experiments ...<br>
 
-The experiments should be performed with technical replicates (the more the better), and you will average the replicates as you prepare the feature data set. It also should be performed with mature experimental platforms, according to best-practice procedures; therefore we should choose recent experiments (not older than ten years). As above, contact me for special permission if you want to deviate from this requirement.
+The experiments should be performed with biological replicates (the more the better). It also should be performed with mature experimental platforms, according to best-practice procedures; therefore we should choose recent experiments (not older than ten years). As above, contact me for special permission if you want to deviate from this requirement.
 
 '''Claim the dataset on the dataset signup page of the [https://github.com/bcb420-2020/Student_Wiki/wiki Student Wiki].'''
 
@@ -82,8 +82,8 @@ Make sure your notebook contains the complete workflow, is fully commented, and 
 == What to hand in ==
 All of your work should be written out as an RNotebook.  Explanations of each step should be outlined using rmarkdown in the notebook interspersed with the code needed to perform the described task.  '''Make sure all the questions listed in the interpretation section are addressed.'''
 
-* knit your RNotebook to html and pdf.  
-** submit your pdf 
+* knit your RNotebook to html.  
+** submit your html notebook to quercus. 
 ** create link to your html notebook on the readme of your repository.
 ** Add the link to the student wiki.  
 
