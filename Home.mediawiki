@@ -212,7 +212,8 @@ Task:
 * Due : February 4 , 2020 @ 20:00
 
 Data set selection and initial Processing. 
-* [[./Assignment#1|Assignment #1]]
+* [[Assignment#1|Assignment#1]]
+
 
 === Assignemnt 2 ===
 * '''worth 20 marks'''
