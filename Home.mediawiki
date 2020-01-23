@@ -124,8 +124,8 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 |-
 ! scope="row"| January 21, 2020
 | Quiz on preparatory material <br> Getting RNASeq data from GEO? or other sources?
-| [https://risserlin.github.io/BCB420-lectures-public/lecture3_expression_analysis.html#1 lecture 3 slides]
 | 
+| [https://risserlin.github.io/BCB420-lectures-public/lecture3_expression_analysis.html#1 lecture 3 slides]
 |-
 ! scope="row"| January 28, 2020
 | Normalization and Identifier mapping
