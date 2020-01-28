@@ -129,12 +129,12 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 |-
 ! scope="row"| January 28, 2020
 | Normalization and Identifier mapping
-| 
+| Read:[https://www.nature.com/articles/nmeth.3963 PMID:27575621],[https://www.ncbi.nlm.nih.gov/pubmed/20196867 PMID:20196867], [https://www.ncbi.nlm.nih.gov/pubmed/30379879 PMID:30379879]
 | [https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html lecture 4 slides]
 |-
 ! scope="row"| February 4, 2020
 | Differential gene expression analysis cont'd
-| Assignment #1 Due
+| '''Assignment #1 Due''', Read: [https://www.ncbi.nlm.nih.gov/pubmed/23975260 PMID:23975260]
 | 
 |-
 ! scope="row"| February 11, 2020
