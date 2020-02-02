@@ -134,7 +134,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 |-
 ! scope="row"| February 4, 2020
 | Differential gene expression analysis cont'd
-| '''Assignment #1 Due''', Read: [https://www.ncbi.nlm.nih.gov/pubmed/23975260 PMID:23975260]
+| '''Assignment #1 Due''', Read: [https://www.ncbi.nlm.nih.gov/pubmed/23975260 EdgeR (PMID:23975260)], [https://www.ncbi.nlm.nih.gov/pubmed/25605792 Limma (PMID:25605792)]
 | 
 |-
 ! scope="row"| February 11, 2020
