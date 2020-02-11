@@ -219,6 +219,9 @@ Data set selection and initial Processing.
 * '''worth 20 marks'''
 * Due : March 3 , 2020 @ 20:00
 
+Differential Gene expression and Preliminary ORA
+*[[Assignment#2|Assignment#2]]
+
 === Assignemnt 3 ===
 * '''worth 20 marks'''
 * Due : March 24 , 2020 @ 20:00
