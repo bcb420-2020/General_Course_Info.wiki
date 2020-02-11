@@ -140,7 +140,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| February 11, 2020
 | Enrichment Analysis and Annotation Sources
 | 
-| 
+| [https://risserlin.github.io/BCB420-lectures-public/lecture6_annotation_resources_and_prelim_ORA.html#1 lecture 6 slides]
 |-
 ! scope="row"| February 18, 2020
 | Reading Week - no class
