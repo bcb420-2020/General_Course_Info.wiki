@@ -153,7 +153,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 | [https://risserlin.github.io/BCB420-lectures-public/lecture7_review_intro_to_GSEA.html#1 lecture 7 slides]
 |-
 ! scope="row"| March 3, 2020
-| GSEA and friends - cont'd
+| GSEA and friends - cont'd & Intro Cytoscape
 | Assignment #2 Due
 | 
 |-
