@@ -1,0 +1,80 @@
+= Assignment 3 - Data set Pathway and Network Analysis =
+
+__TOC__
+
+== Overview== 
+* Remember to document your work in your journal concurrently with your progress. Journal entries that are uploaded in bulk at the end of your work will not be considered evidence of ongoing engagement.
+* Your task will involve writing an R Notebook. Place your notebook code in your bcb-420 github repo in the bcb420-2020 organization and link to the Notebook from your Journal.
+* Your work must be completed by 20:00 on the due date.
+
+Your task is to take the ranked data that was created in Assignment #2 and perform non-thresholded pathway analysis.  Once you performed pathways analysis you summarize and visualize your results using Cytoscape and the Enrichment map pipeline.  
+
+Include a brief introduction section with a summary of the normalization and scoring done in the first two assignments.  Assume that the person reading the report has not read your assignment #1 or #2 report.  Including basic statistics from that analysis will be helpful. (for example, data downloaded from GEO with id X, …)
+
+You can include your previous notebooks as subsections of this report by following the instructions outlined here: https://yihui.org/knitr/demo/child/
+
+== Non-thresholded Gene set Enrichment Analysis ==
+
+Conduct non-thresholded gene set enrichment analysis using the ranked set of genes from Assignment #2.
+
+# What method did you use? What genesets did you use?  Make sure to specify versions and cite your methods.
+# Summarize your enrichment results.
+# How do these results compare to the results from the thresholded analysis in Assignment #2.  Compare qualitatively.  Is this a straight forward comparison?  Why or why not?
+
+== Visualize your Gene set Enrichment Analysis in Cytoscape ==
+
+Using your results from your non-thresholded gene set enrichment analysis visualize your results in Cytoscape.
+
+# Create an enrichment map - how many nodes and how many edges in the resulting map? What thresholds were used to create this map?  Make sure to record all thresholds. Include a screenshot of your network prior to manual layout.
+# Annotate your network - what parameters did you use to annotate the network.  If you are using the default parameters make sure to list them as well.
+# Make a publication ready figure - include this figure with proper legends in your notebook.
+# Collapse your network to a theme network.  What are the major themes present in this analysis?  Do they fit with the model?  Are there any novel pathways or themes?
+
+* Present your results with the use of tables and screenshots.  All figures should have appropriate figure legends.  
+* If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
+
+== Interpretation and detailed view of results ==
+
+The most important aspect of the analysis is relating your results back to the initial data and question.
+
+# Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
+# Can you find evidence, i.e. publications,  to support some of the results that you see. How does this evidence support your result?
+
+Using your networks and results from the previous section add '''one''' of the following:
+
+# Add a post analysis to your main network using specific transcription factors, microRNAs or drugs.  Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model).  What does this post analysis show?
+# Choose a specific pathway or theme to investigate in more detail.  Why did you choose this pathway or theme?  Show the pathway or theme as a gene network or as a pathway diagram.  Annotate the network or pathway with your original log fold expression values and p-values to show how it is effected in your model.  (Hint: if the theme or pathway is not from database that has detailed mechanistic information like Reactome you can use apps like GeneMANIA or String to build the the interaction network.)
+# Sometimes the most interesting information is the gene that has no information.  In this type of pathway analysis we can only discover what we have already described previously in the literature or pathway databases.  Often pathways found in one disease are applicable to other diseases so this technique can be very helpful.  It is important to highlight any genes that are significantly differentially expressed in your model but are not annotated to any pathways.  We refer to this set of genes as the dark matter.  
+## Include a heatmap of any significant genes that are not annotated to any of the pathways returned in the enrichment analysis. 
+## Include a heatmap of any significant genes that are not annotated to any pathways in entire set of pathways used for the analysis. 
+
+== What to hand in ==
+
+'''Name your Rmarkdown file A3_<yourname>.Rmd and place it in the root directory of your repo.'''
+
+This report should be well organized and easy to read.  Make sure to include the following elements:
+* Student name and title
+* Data source used for the analysis
+* Introduction to the data used.  Include figures to describe the data. If using figures from the paper make sure to cite them.
+* Table of contents
+* Headers
+* References - reference all packages that you used!
+* Utilize rmarkdown features to make the report more readable.
+
+All of your work should be written out as an RNotebook. Explanations of each step should be outlined using rmarkdown in the notebook interspersed with the code needed to perform the described task. Make sure all the questions listed in the interpretation section are addressed.
+
+# knit your RNotebook to html.
+# submit your html notebook to quercus.
+# create link to your html notebook on the readme of your repository.
+# Add the link to the student wiki.
+
+We will be pulling your repos and compiling your notebooks as well. Make sure that all additional packages not in the base docker image are checked for and installed if needed.
+
+Before handing in your assignment test that it will compile with our docker by running the following command:
+
+docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
+
+== Further reading, links and resources == 
+
+* Reimand J, Isserlin R, Voisin V, Kucera M, Tannus-Lopes C, Rostamianfar A, Wadi L, Meyer M, Wong J, Xu C, Merico D, Bader GD. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc. 2019 Feb;14(2):482-517 [https://www.ncbi.nlm.nih.gov/pubmed/30664679 Pubmed]
+
