@@ -160,7 +160,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| March 10, 2020
 | Cytoscape
 | 
-| [https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-cs-2020-ucsf.html#/ Cytoscape][https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/ Enrichment Map]
+| [https://cytoscape.org/cytoscape-tutorials/presentations/intro-cytoscape-cs-2020-ucsf.html#/ Cytoscape], [https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/ Enrichment Map]
 |-
 ! scope="row"| March 17, 2020
 | Cytoscape Apps and RCy3
