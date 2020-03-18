@@ -165,16 +165,16 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| March 17, 2020
 | Cytoscape Apps and RCy3
 | 
-| 
+| [https://risserlin.github.io/BCB420-lectures-public/lecture10.html#1 lecture 10 - Cytoscape Apps]
 |-
 ! scope="row"| March 24, 2020
 | 
-| Assignment #3 Due
+| 
 | 
 |-
 ! scope="row"| March 31, 2020
 | 
-|
+| Assignment #3 Due (April 3)
 |  
 |}
 
@@ -224,7 +224,7 @@ Differential Gene expression and Preliminary ORA
 
 === Assignemnt 3 ===
 * '''worth 20 marks'''
-* Due : March 24 , 2020 @ 20:00
+* Due : April 3 , 2020 @ 13:00
 
 Data set Pathway and Network Analysis
 *[[Assignment#3|Assignment#3]]
