@@ -170,7 +170,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| March 24, 2020
 | 
 | 
-| [https://github.com/risserlin/BCB420-lectures-public/blob/master/lecture_pdfs/lecture11_post_analysis_dark_matter.pdf PDF]
+| [https://risserlin.github.io/BCB420-lectures-public/lecture11.html lecture 11- slides], [https://github.com/risserlin/BCB420-lectures-public/blob/master/lecture_pdfs/lecture11_post_analysis_dark_matter.pdf PDF]
 |-
 ! scope="row"| March 31, 2020
 | 
