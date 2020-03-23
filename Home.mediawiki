@@ -135,7 +135,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| February 4, 2020
 | Differential gene expression analysis cont'd
 | '''Assignment #1 Due''', Read: [https://www.ncbi.nlm.nih.gov/pubmed/23975260 EdgeR (PMID:23975260)], [https://www.ncbi.nlm.nih.gov/pubmed/25605792 Limma (PMID:25605792)]
-| [https://risserlin.github.io/BCB420-lectures-public/lecture5_differential_expression.html#1 lecture 5 slides]
+| [https://risserlin.github.io/BCB420-lectures-public/lecture5_differential_expression.html#1 lecture 5 slides], [https://github.com/risserlin/BCB420-lectures-public/blob/master/lecture_pdfs/lecture5_differential_expression.pdf PDF]
 |-
 ! scope="row"| February 11, 2020
 | Enrichment Analysis and Annotation Sources
@@ -150,12 +150,12 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| February 25, 2020
 | GSEA and friends.
 | Read [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1239896/ GSEA] and [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3618321/ GSVA]
-| [https://risserlin.github.io/BCB420-lectures-public/lecture7_review_intro_to_GSEA.html#1 lecture 7 slides]
+| [https://risserlin.github.io/BCB420-lectures-public/lecture7_review_intro_to_GSEA.html#1 lecture 7 slides],[https://github.com/risserlin/BCB420-lectures-public/blob/master/lecture_pdfs/lecture7_analysis_recap_GSEA_intro.pdf PDF]
 |-
 ! scope="row"| March 3, 2020
 | GSEA and friends - cont'd & Intro Cytoscape
 | Assignment #2 Due
-| [https://risserlin.github.io/BCB420-lectures-public/lecture8.html#1 lecture 8 slides]
+| [https://risserlin.github.io/BCB420-lectures-public/lecture8.html#1 lecture 8 slides], [https://github.com/risserlin/BCB420-lectures-public/blob/master/lecture_pdfs/lecture8_gsearecap_and_cytoscape_intro.pdf PDF]
 |-
 ! scope="row"| March 10, 2020
 | Cytoscape
@@ -165,12 +165,12 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| March 17, 2020
 | Cytoscape Apps and RCy3
 | 
-| [https://risserlin.github.io/BCB420-lectures-public/lecture10.html#1 lecture 10 - Cytoscape Apps]
+| [https://risserlin.github.io/BCB420-lectures-public/lecture10.html#1 lecture 10 - Cytoscape Apps] , [https://github.com/risserlin/BCB420-lectures-public/blob/master/lecture_pdfs/lecture10_cytoscape_and_other_apps.pdf PDF]
 |-
 ! scope="row"| March 24, 2020
 | 
 | 
-| 
+| [https://github.com/risserlin/BCB420-lectures-public/blob/master/lecture_pdfs/lecture11_post_analysis_dark_matter.pdf PDF]
 |-
 ! scope="row"| March 31, 2020
 | 
