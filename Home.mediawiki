@@ -175,7 +175,7 @@ The below schedule outline is not set in stone.  It '''will''' be changed and up
 ! scope="row"| March 31, 2020
 | 
 | Assignment #3 Due (April 3)
-|  
+| [https://cytoscape.org/cytoscape-tutorials/presentations/bioc2018_Rcy3_intro.html#/4 Cytoscape Automation Lecture] 
 |}
 
 == Quiz ==
